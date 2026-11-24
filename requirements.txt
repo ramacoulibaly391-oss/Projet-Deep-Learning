@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+xgboost
+tensorflow
+streamlit
+matplotlib
+pillow
+joblib

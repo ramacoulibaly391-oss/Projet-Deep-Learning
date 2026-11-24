@@ -1,0 +1,9 @@
+question scientifique,comparaison,écart de F1 macro (points),écart-type (points),"verdict (écart > max(1 point, écart-type))"
+1. Plusieurs espaces de couleur améliorent-ils la performance ?,A2 - A1,3.03,1.86,gain
+2. L'extraction multi-échelle caractérise-t-elle mieux les fèves ?,A3 - A1,2.81,3.16,pas de différence nette
+3. Le réseau siamois améliore-t-il la discrimination ?,A4 - A1,0.9,2.61,pas de différence nette
+4a. Le Transformer apporte-t-il un gain (siamois sans / avec Transformer) ?,A6 - A4,-0.04,1.74,pas de différence nette
+4b. Le Transformer apporte-t-il un gain par rapport à un CNN classique ?,M5 - M1,-0.45,2.59,pas de différence nette
+5. L'ANFIS améliore-t-il la performance ?,A5 - A1,2.31,1.54,gain
+6a. L'architecture complète est-elle supérieure au CNN de référence ?,A7 - A1,3.09,1.76,gain
+"6b. L'architecture complète est-elle supérieure à la meilleure variante simple (A2, A3, A5) ?",A7 - A2,0.06,0.62,pas de différence nette

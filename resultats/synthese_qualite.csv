@@ -1,0 +1,8 @@
+contrôle,résultat
+Nombre d'images,4470
+Classes,"Category 1 (1917), Category 2 (1675), Category 3 (878)"
+Taille des images,"60 x 60 pixels, 3 canaux"
+Images corrompues,0
+Doublons exacts (fichiers / pixels),0 / 0
+Fèves distinctes estimées (quasi-doublons regroupés),1970
+Images atypiques (luminosité / contraste / netteté),0 / 10 / 130
